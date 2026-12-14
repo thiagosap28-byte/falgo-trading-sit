@@ -150,6 +150,20 @@
     steps.forEach(function (s) { io.observe(s); });
   }
 
+
+  /* ---------- checkout: repassa UTMs/fbclid e marca o clique no Pixel ---------- */
+  (function () {
+    var keep = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "fbclid", "src", "sck"];
+    var qs = new URLSearchParams(location.search), extra = [];
+    keep.forEach(function (k) { if (qs.get(k)) extra.push([k, qs.get(k)]); });
+    if (qs.get("utm_source") && !qs.get("src")) extra.push(["src", qs.get("utm_source")]);
+    if (qs.get("utm_campaign") && !qs.get("sck")) extra.push(["sck", [qs.get("utm_campaign"), qs.get("utm_content")].filter(Boolean).join("|")]);
+    document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(function (a) {
+      if (extra.length) { var u = new URL(a.href); extra.forEach(function (p) { u.searchParams.set(p[0], p[1]); }); a.href = u.toString(); }
+      a.addEventListener("click", function () { if (window.fbq) fbq("trackCustom", "CliqueComprar", { value: 47, currency: "BRL" }); });
+    });
+  })();
+
   /* ---------- reveal, contadores, nav, barra de compra ---------- */
   var rv = new IntersectionObserver(function (es) {
     es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); rv.unobserve(e.target); } });
