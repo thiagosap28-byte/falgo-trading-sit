@@ -172,6 +172,8 @@ section{position:relative}
 .previews figure{margin:0}
 .previews .pg{border-radius:8px;overflow:hidden;box-shadow:0 0 0 1px var(--line),0 24px 60px -20px rgba(0,0,0,.8);transition:transform .4s,box-shadow .4s}
 .previews .pg:hover{transform:translateY(-8px) rotate(-1deg);box-shadow:0 0 0 1px var(--cyan),0 30px 70px -20px rgba(34,211,238,.45)}
+.previews .pg{position:relative}
+.previews .pg::after{content:"\1F512  Conteúdo completo no playbook";position:absolute;left:50%;top:55%;transform:translate(-50%,-50%);white-space:nowrap;padding:8px 14px;border-radius:999px;background:rgba(5,11,20,.86);color:#fff;font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;box-shadow:0 0 0 1px rgba(34,211,238,.5),0 0 24px rgba(34,211,238,.35)}
 .previews figcaption{font-size:14px;color:var(--muted);margin-top:12px}
 @media(max-width:900px){.previews{grid-template-columns:repeat(2,1fr)}}
 
