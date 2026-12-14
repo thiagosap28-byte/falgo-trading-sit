@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Modelo Golden Zone 70% — Playbook | Falgo Trading</title>
+<meta name="description" content="O operacional completo de day trade em NQ e ES no gráfico de 1 minuto: 5 critérios, gestão de risco e checklist. Playbook em PDF da Falgo Trading.">
+<meta name="theme-color" content="#050B14">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Modelo Golden Zone 70% — Playbook | Falgo Trading">
+<meta property="og:description" content="5 critérios. Uma entrada. Nenhum palpite. O operacional completo de day trade em NQ e ES.">
+<meta property="og:image" content="assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<!-- Meta Pixel: cole o código do seu pixel aqui (veja o README) -->
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.2 4.2L19 7"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 017 0v3"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M13 3L5 14h6l-1 7 8-11h-6z"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#topo" aria-label="Falgo Trading, início"><img src="assets/img/favicon.png" alt="" width="38" height="38"><span>FALGO <b>TRADING</b></span></a>
+    <nav aria-label="Seções">
+      <ul>
+        <li><a href="#modelo">O modelo</a></li>
+        <li><a href="#conteudo">Conteúdo</a></li>
+        <li><a href="#oferta">Oferta</a></li>
+        <li><a href="#faq">Dúvidas</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="https://pay.hotmart.com/V108951540D">Comprar <svg><use href="#i-arrow"/></svg></a>
+  </div>
+</header>
+
+<main id="topo">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="dots"></div>
+  <div class="glow a"></div><div class="glow b"></div>
+  <div class="rings" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker">Playbook · Day trade em NQ e ES</p>
+      <h1><span class="l"><span>5 critérios.</span></span><span class="l"><span>Uma entrada.</span></span><span class="l"><span><em>Nenhum palpite.</em></span></span></h1>
+      <p class="lead">O <strong style="color:#fff">Modelo Golden Zone 70%</strong> é o operacional completo, com regras fechadas de entrada, stop, alvo e risco. Ou os cinco critérios aparecem, na ordem, ou não há trade.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://pay.hotmart.com/V108951540D">Quero o playbook por R$ 47 <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn ghost" href="#modelo">Ver o modelo</a>
+      </div>
+      <div class="meta"><span>PDF · 22 páginas</span><span>13 capítulos</span><span>Acesso imediato</span><span>Garantia de 7 dias</span></div>
+    </div>
+    <div class="term" aria-label="Animação ilustrativa do modelo em um gráfico de 1 minuto com dados simulados">
+      <div class="term-top"><span>NQ · M1 · GOLDEN ZONE 70%</span><span class="live"><i></i>SIMULAÇÃO</span></div>
+      <canvas id="heroChart"></canvas>
+      <div class="term-foot"><span id="heroStatus">Aguardando tomada de liquidez…</span><span>Ilustração · dados simulados</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span><b>01</b> Tomada de liquidez</span><span><b>02</b> CHoCH no M1</span><span><b>03</b> Ondas 1-2-3</span><span><b>04</b> Toque exato nos 70%</span><span><b>05</b> Premium ou desconto</span><span><b>STOP</b> além dos 88,6%</span><span><b>ALVO</b> 2R</span><span><b>06:00–15:00</b> NY</span>
+    <span><b>01</b> Tomada de liquidez</span><span><b>02</b> CHoCH no M1</span><span><b>03</b> Ondas 1-2-3</span><span><b>04</b> Toque exato nos 70%</span><span><b>05</b> Premium ou desconto</span><span><b>STOP</b> além dos 88,6%</span><span><b>ALVO</b> 2R</span><span><b>06:00–15:00</b> NY</span>
+  </div>
+</div>
+
+<!-- PROBLEMA -->
+<section class="sec">
+  <div class="wrap">
+    <p class="kicker rv">O problema</p>
+    <h2 class="rv">Se você opera assim,<br>o problema <em>não é o mercado</em></h2>
+    <div class="grid3">
+      <article class="card rv d1"><div class="ic"><svg><use href="#i-bolt"/></svg></div><h3>Entra por impulso</h3><p>O preço anda, bate o medo de ficar de fora e você clica sem nenhum critério conferido.</p></article>
+      <article class="card rv d2"><div class="ic"><svg><use href="#i-x"/></svg></div><h3>Stop sem lógica</h3><p>O stop fica num número redondo ou “onde dá”, e o alvo muda com o trade aberto.</p></article>
+      <article class="card rv d3"><div class="ic"><svg><use href="#i-shield"/></svg></div><h3>Não sabe quando parar</h3><p>Depois de um stop vem outro trade para recuperar, e o dia ruim vira uma semana ruim.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- MODELO -->
+<section class="sec model" id="modelo">
+  <div class="wrap">
+    <p class="kicker rv">A solução</p>
+    <h2 class="rv">O modelo em <em>5 critérios</em>,<br>sempre nesta ordem</h2>
+    <p class="lead rv">Uma reversão no gráfico de 1 minuto: o preço toma a liquidez, muda a estrutura com força e volta para um ponto exato da retração. Role a página e veja cada critério acontecer no gráfico.</p>
+    <div class="story">
+      <div class="stick">
+        <div class="chartbox">
+          <canvas id="modelChart" aria-label="Gráfico ilustrativo que destaca o critério ativo"></canvas>
+          <div class="cap"><span id="modelCap">01 · Tomada de liquidez</span><span>Ilustração · dados simulados</span></div>
+        </div>
+      </div>
+      <div class="steps">
+        <article class="step on" data-stage="0">
+          <div class="num">CRITÉRIO 01</div>
+          <h3>Tomada de liquidez</h3>
+          <p>Todo trade começa aqui. O preço passa de um topo ou fundo relevante, executa as ordens paradas e volta.</p>
+          <ul><li>Fundo ou topo anterior relevante (M15)</li><li>Fundos ou topos iguais</li><li>Mínima ou máxima da Ásia e de Londres</li><li>Mínima ou máxima do dia anterior</li></ul>
+        </article>
+        <article class="step" data-stage="1">
+          <div class="num">CRITÉRIO 02</div>
+          <h3>Mudança de estrutura</h3>
+          <p>Depois da tomada, o preço rompe o <strong style="color:#fff">último topo visível</strong> da perna anterior (ou o último fundo, na venda). É o CHoCH, e o pavio já confirma.</p>
+        </article>
+        <article class="step" data-stage="2">
+          <div class="num">CRITÉRIO 03</div>
+          <h3>Ondas 1-2-3</h3>
+          <p>O movimento que rompe a estrutura vem em três pernas: impulso, correção e novo impulso. A entrada nunca acontece durante as ondas.</p>
+        </article>
+        <article class="step" data-stage="3">
+          <div class="num">CRITÉRIO 04</div>
+          <h3>Golden zone: 70%</h3>
+          <p>Fibonacci do início do movimento ao fim da onda 3. A entrada é uma ordem limitada no <strong style="color:#fff">toque exato dos 70%</strong>, com o nível dentro de um POI.</p>
+          <ul><li>Order block, FVG, IFVG ou breaker block</li><li>Stop 2 ticks além dos 88,6%</li><li>Alvo de 2R, perto dos 32,8%</li></ul>
+        </article>
+        <article class="step" data-stage="4">
+          <div class="num">CRITÉRIO 05</div>
+          <h3>Premium ou desconto</h3>
+          <p>Divida o range do dia (desde as 18:00 NY) ao meio. Compra só na metade de baixo, em desconto. Venda só na metade de cima, em premium.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GESTÃO -->
+<section class="sec" style="padding-top:40px">
+  <div class="wrap">
+    <p class="kicker rv">Gestão definida antes do clique</p>
+    <h2 class="rv">Regras que <em>protegem a conta</em></h2>
+    <div class="stats rv">
+      <div class="stat"><b><span data-count="88.6" data-dec="1">0</span><small>%</small></b><span>Stop 2 ticks além deste nível</span></div>
+      <div class="stat"><b><span data-count="2">0</span><small>R</small></b><span>Alvo: duas vezes o risco</span></div>
+      <div class="stat"><b>06–15<small>h</small></b><span>Janela de entradas (NY)</span></div>
+      <div class="stat"><b><span data-count="1">0</span><small>%</small></b><span>Risco máximo por trade</span></div>
+      <div class="stat"><b><span data-count="3">0</span></b><span>Trades por dia, no máximo. Dois stops encerram o dia</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- VÍDEO -->
+<section class="sec" style="padding-top:60px">
+  <div class="dots"></div>
+  <div class="wrap video-grid">
+    <div>
+      <p class="kicker rv">Assista</p>
+      <h2 class="rv">Veja a Falgo Trading <em>em ação</em></h2>
+      <p class="lead rv">Um vídeo curto, direto do gráfico, sem enrolação.</p>
+      <a class="btn rv" href="https://pay.hotmart.com/V108951540D" style="margin-top:20px">Quero o playbook <svg><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="phone rv">
+      <div class="screen">
+        <button class="poster" id="ytPoster" data-id="24vSTRnEbKs" aria-label="Reproduzir o vídeo da Falgo Trading" style="background-image:url('https://i.ytimg.com/vi/24vSTRnEbKs/hqdefault.jpg'),url('assets/img/emblema-falcao.webp')">
+          <span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTEÚDO -->
+<section class="sec" id="conteudo">
+  <div class="wrap">
+    <div class="inside">
+      <div class="book rv"><div class="cover"><img src="assets/img/capa-playbook.webp" alt="Capa do e-book Modelo Golden Zone 70% — Playbook" width="700" height="990"></div></div>
+      <div>
+        <p class="kicker rv">O que vem dentro</p>
+        <h2 class="rv">13 capítulos, do primeiro critério ao <em>diário de trade</em></h2>
+        <ul class="chapters rv">
+          <li>Antes de começar: ativos, gráfico e horário</li>
+          <li>O modelo em uma página: checklist</li>
+          <li>Critério 1: tomada de liquidez</li>
+          <li>Critério 2: mudança de estrutura</li>
+          <li>Critério 3: ondas de impulso</li>
+          <li>Critério 4: a golden zone e os POIs</li>
+          <li>Critério 5: premium e desconto</li>
+          <li>Gestão do trade e tamanho da posição</li>
+          <li>Quando não entrar</li>
+          <li>Disciplina e rotina do pregão</li>
+          <li>Casos reais em NQ</li>
+          <li>Treino em replay e ficha de revisão</li>
+          <li>Glossário</li>
+        </ul>
+      </div>
+    </div>
+    <div class="previews">
+      <figure class="rv"><div class="pg"><img src="assets/img/previa-checklist.webp" alt="Página do checklist do modelo em uma página" loading="lazy" width="760" height="1075"></div><figcaption>Checklist de uma página</figcaption></figure>
+      <figure class="rv d1"><div class="pg"><img src="assets/img/previa-golden-zone.webp" alt="Página sobre a golden zone com ilustração" loading="lazy" width="760" height="1075"></div><figcaption>Cada critério com ilustrações</figcaption></figure>
+      <figure class="rv d2"><div class="pg"><img src="assets/img/previa-premium.webp" alt="Página sobre premium e desconto" loading="lazy" width="760" height="1075"></div><figcaption>Regras objetivas, sem achismo</figcaption></figure>
+      <figure class="rv d3"><div class="pg"><img src="assets/img/previa-caso-real.webp" alt="Página de casos reais em NQ" loading="lazy" width="760" height="1075"></div><figcaption>Casos reais conferidos um a um</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUEM -->
+<section class="sec" style="padding-top:40px">
+  <div class="wrap">
+    <p class="kicker rv">Sem promessa milagrosa</p>
+    <h2 class="rv">Para quem <em>é</em> e para quem não é</h2>
+    <div class="fit" style="margin-top:44px">
+      <div class="card yes rv"><h3>É para você se</h3>
+        <ul>
+          <li><svg style="color:var(--cyan)"><use href="#i-check"/></svg>Você já conhece candle, topo, fundo e contratos futuros</li>
+          <li><svg style="color:var(--cyan)"><use href="#i-check"/></svg>Quer regras objetivas em vez de opinião</li>
+          <li><svg style="color:var(--cyan)"><use href="#i-check"/></svg>Opera ou quer operar NQ, MNQ, ES ou MES</li>
+          <li><svg style="color:var(--cyan)"><use href="#i-check"/></svg>Aceita treinar em replay antes de arriscar dinheiro</li>
+        </ul>
+      </div>
+      <div class="card rv d1"><h3>Não é para você se</h3>
+        <ul>
+          <li><svg style="color:var(--orange)"><use href="#i-x"/></svg>Procura promessa de ganho rápido ou garantido</li>
+          <li><svg style="color:var(--orange)"><use href="#i-x"/></svg>Nunca viu um gráfico de preço</li>
+          <li><svg style="color:var(--orange)"><use href="#i-x"/></svg>Quer operar sem stop</li>
+          <li><svg style="color:var(--orange)"><use href="#i-x"/></svg>Não aceita ficar fora quando o setup não aparece</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section class="sec" id="oferta">
+  <div class="glow" style="width:700px;height:700px;background:#0E7490;left:50%;top:50%;transform:translate(-50%,-50%);opacity:.35"></div>
+  <div class="wrap offer-wrap">
+    <div class="offer rv">
+      <div class="seal"><span><b>7</b>dias de<br>garantia</span></div>
+      <div class="offer-in">
+        <p class="kicker" style="justify-content:center">Oferta</p>
+        <h2>Modelo Golden Zone 70%<br><em>Playbook</em></h2>
+        <ul class="offer-list">
+          <li><svg><use href="#i-check"/></svg>E-book em PDF com 22 páginas e 13 capítulos</li>
+          <li><svg><use href="#i-check"/></svg>Os 5 critérios com ilustrações e erros comuns</li>
+          <li><svg><use href="#i-check"/></svg>Gestão de risco com cálculo de contratos</li>
+          <li><svg><use href="#i-check"/></svg>Checklist de uma página para imprimir</li>
+          <li><svg><use href="#i-check"/></svg>2 casos reais em NQ, critério por critério</li>
+          <li><svg><use href="#i-check"/></svg>Roteiro e ficha de treino em replay</li>
+        </ul>
+        <div class="price"><small>R$</small><strong>47</strong></div>
+        <div class="inst">à vista ou em até 12x de R$ 4,86 no cartão</div>
+        <a class="btn" href="https://pay.hotmart.com/V108951540D">Comprar agora <svg><use href="#i-arrow"/></svg></a>
+        <div class="trust">
+          <span><svg><use href="#i-lock"/></svg>Pagamento seguro pela Hotmart</span>
+          <span><svg><use href="#i-bolt"/></svg>Acesso imediato por e-mail</span>
+          <span><svg><use href="#i-shield"/></svg>Garantia incondicional de 7 dias</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" id="faq" style="padding-top:40px">
+  <div class="wrap">
+    <p class="kicker rv" style="justify-content:center">Perguntas frequentes</p>
+    <h2 class="rv" style="text-align:center">Dúvidas <em>comuns</em></h2>
+    <div class="faq">
+      <details class="rv"><summary>Como recebo o material?</summary><p>Depois da confirmação do pagamento, você recebe o acesso ao PDF por e-mail, pela Hotmart.</p></details>
+      <details class="rv"><summary>Em quais ativos o modelo funciona?</summary><p>O playbook foi escrito para futuros do Nasdaq-100 (NQ e MNQ) e do S&amp;P 500 (ES e MES), no gráfico de 1 minuto.</p></details>
+      <details class="rv"><summary>Em que horário eu opero?</summary><p>As entradas são das 06:00 às 15:00 no horário de Nova York. Em Brasília, isso equivale a 08:00–17:00 durante o inverno americano e 07:00–16:00 durante o horário de verão americano.</p></details>
+      <details class="rv"><summary>Preciso de experiência?</summary><p>Você precisa conhecer o básico de gráfico e de contratos futuros. O material não ensina a operar do zero.</p></details>
+      <details class="rv"><summary>Posso praticar sem arriscar dinheiro?</summary><p>Sim, e é o recomendado. O playbook traz um roteiro de treino em replay e uma ficha para usar antes da conta simulada e da conta real.</p></details>
+      <details class="rv"><summary>Vocês dão sinais de entrada?</summary><p>Não. O playbook ensina um modelo de leitura e gestão para você estudar e aplicar. Não há sinais em tempo real nem recomendação de investimento.</p></details>
+      <details class="rv"><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Peça o reembolso pela Hotmart dentro do prazo.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="sec final">
+  <div class="dots"></div>
+  <div class="wrap" style="position:relative">
+    <img class="emblem rv" src="assets/img/emblema-falcao.webp" alt="Emblema da Falgo Trading" width="220" height="220" loading="lazy">
+    <h2 class="rv">Pare de operar<br><em>no palpite.</em></h2>
+    <p class="lead rv" style="margin:0 auto 34px">Cinco critérios, regras de gestão e uma rotina para seguir todos os dias.</p>
+    <a class="btn rv" href="https://pay.hotmart.com/V108951540D">Quero o playbook por R$ 47 <svg><use href="#i-arrow"/></svg></a>
+    <p class="slogan">DISCIPLINA • ESTRATÉGIA • RESULTADO</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#topo"><img src="assets/img/favicon.png" alt="" width="38" height="38"><span>FALGO <b>TRADING</b></span></a>
+    <div>
+      <p><strong style="color:var(--soft)">Aviso de risco.</strong> Material educacional. Não é recomendação de investimento. Operar contratos futuros envolve risco de perda, que pode ser maior do que a margem depositada. Resultados passados não garantem resultados futuros. As animações e ilustrações deste site usam dados simulados.</p>
+      <p>© 2026 Falgo Trading. Todos os direitos reservados. Pagamentos processados pela Hotmart.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="buybar" id="buybar">
+  <div><b>R$ 47</b>ou 12x de R$ 4,86</div>
+  <a class="btn" href="https://pay.hotmart.com/V108951540D">Comprar agora</a>
+</div>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
