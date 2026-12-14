@@ -1,6 +1,6 @@
 # Permite que a página de pagamento da Hotmart carregue as imagens do checkout
 <IfModule mod_headers.c>
-  <FilesMatch "\.(png|jpe?g|webp)$">
+  <FilesMatch "\.(png|jpe?g|webp|mp4)$">
     Header set Access-Control-Allow-Origin "*"
   </FilesMatch>
 </IfModule>
